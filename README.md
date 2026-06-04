@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rishi 👋
 
-<!--
-**iHrushikesh/iHrushikesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer passionate about building reliable systems and understanding intelligent ones.
 
-Here are some ideas to get you started:
+🍕 Baking pizza enthusiast  
+🥾 Weekend hiker  
+🔬 Aspiring AI researcher
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Areas of Interest
+
+Currently exploring the intersection of:
+
+🔹 AI Alignment & AI Safety  
+🔹 Mechanistic Interpretability  
+🔹 LLM Systems  
+🔹 AI Infrastructure  
+🔹 Developer Experience  
+🔹 Distributed Systems  
+
+
+## 🌱 Currently Learning
+
+- ARENA (AI Safety & Interpretability curriculum)
+- TransformerLens
+- Mechanistic Interpretability
+- LLM Evaluation & Alignment
+- Deep Learning Research Papers
